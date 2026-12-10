@@ -1,4 +1,5 @@
 import { FlatList, StyleSheet, Text, View } from "react-native";
+import MenuCard from "../components/MenuCard";
 
 const menu = [
   { id: "1", name: "Cappuccino", price: 180, details: "Espresso with steamed milk" },
@@ -18,11 +19,7 @@ export default function MenuScreen() {
         data={menu}
         keyExtractor={(item) => item.id}
         renderItem={({ item }) => (
-          <View style={styles.row}>
-            <Text>
-              {item.name} - Rs. {item.price}
-            </Text>
-          </View>
+          <MenuCard name={item.name} price={item.price} details={item.details} />
         )}
         ListEmptyComponent={<Text style={styles.emptyText}>No items found</Text>}
       />
@@ -46,9 +43,6 @@ const styles = StyleSheet.create({
     fontSize: 14,
     color: "#555",
     marginBottom: 12,
-  },
-  row: {
-    paddingVertical: 10,
   },
   emptyText: {
     textAlign: "center",
