@@ -11,8 +11,6 @@
 | Ideal use case | Small settings and preferences | Offline structured local data | Shared data with user login | Real-time shared app data |
 | Scalability | Single device, small data | Single device, larger data | Scales with database plan | Scales automatically with usage |
 
-Every cell is 3 to 6 words. Verify the offline and scalability rows against the official docs before submitting.
-
 ## Q5: Decide for the Cafe
 
 Design used in the app:
