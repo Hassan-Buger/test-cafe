@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "cafe-app",
+    "slug": "cafe-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "cafeapp",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"]
+  }
+}
